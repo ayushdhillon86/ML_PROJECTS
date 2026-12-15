@@ -40,14 +40,14 @@ model.fit(train, y_train)
 
 pred_rs = np.exp(model.predict(test))   
 real_rs = np.exp(y_test)
-print("\n===== PART B: test phones =====")
+
 for real, p in zip(real_rs, pred_rs):
     print(f"real Rs {real:>6.0f}   model Rs {p:>7.0f}")
 print("MAE:", round(mean_absolute_error(real_rs, pred_rs)))
 print("R2 :", round(r2_score(real_rs, pred_rs), 3))
 
 
-print("\n--- Part B weights (exp(weight) = 'times the price') ---")
+
 for name, w in sorted(zip(train.columns, model.coef_), key=lambda t: -abs(t[1])):
     print(f"{name:<12} {w:>6.2f}   x{np.exp(w):.2f}")
 print(f"{'intercept':<12} {model.intercept_:>6.2f}   = Rs {np.exp(model.intercept_):,.0f}")
