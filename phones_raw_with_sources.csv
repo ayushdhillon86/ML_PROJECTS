@@ -1,0 +1,35 @@
+row,olx_url,model,brand,age_months,age_source,ram_gb,ram_source,storage_gb,condition,has_box,has_bill,price_rs,seller_said
+1,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-kabir-chaura-varanasi-iid-1863500290,iPhone 15,apple,16,seller,6,spec,128,like_new,no,no,44500,"'16 months old', 'brand new condition', battery 85%"
+2,https://www.olx.in/item/mobile-phones-c1453-used-samsung-in-beniya-bagh-varanasi-iid-1863499991,Galaxy F17 5G,samsung,1,seller,4,seller,128,like_new,no,no,17500,'new phone hai 28 din huwa hai'
+3,https://www.olx.in/item/mobile-phones-c1453-used-oppo-in-jagat-ganj-varanasi-iid-1861809019,Oppo A6,oppo,1,seller,6,seller,256,like_new,no,yes,22500,"used 7 days, no faults, bill yes, box lost"
+4,https://www.olx.in/item/mobile-phones-c1453-used-other-mobiles-in-bhelupur-varanasi-iid-1863468322,iQOO 15R,iqoo,4,seller,8,seller,256,good,no,no,45000,"'very good condition', '4 month old', no box no bill"
+5,https://www.olx.in/item/mobile-phones-c1453-used-oppo-in-pandepur-varanasi-iid-1863468199,Oppo A6x 5G,oppo,1,seller,4,seller,128,like_new,no,no,14500,"'only few days old', 'only mobile'"
+6,https://www.olx.in/item/mobile-phones-c1453-used-realme-in-bhelupur-varanasi-iid-1863464409,Realme P4 Pro,realme,10,seller,8,seller,256,like_new,yes,yes,24000,"'New conditions', 'bil box charger', '10 manth old'"
+7,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-sigra-varanasi-iid-1863484351,Vivo Y29 5G,vivo,24,launch,8,seller,128,like_new,no,no,11500,'Mint condition'
+8,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-shiupur-varanasi-iid-1863477848,iPhone X,apple,109,launch,3,spec,64,fair,no,no,11000,"display replaced once, phone only"
+9,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-tulsi-nagar-colony-varanasi-iid-1863474846,Redmi Note 8,xiaomi,86,launch,4,seller,64,fair,no,no,5000,"'Display change', '4/64'"
+10,https://www.olx.in/item/mobile-phones-c1453-used-one-plus-in-nai-basti-near-panaria-bazar-varanasi-iid-1863218957,OnePlus Nord CE3 Lite,oneplus,44,launch,8,seller,128,like_new,yes,yes,13890,"'never opened', original box and bill"
+11,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-jolha-varanasi-iid-1863466636,iPhone 15 Pro,apple,39,launch,8,spec,256,good,no,no,64999,"'good condition', battery replaced with original"
+12,https://www.olx.in/item/mobile-phones-c1453-used-one-plus-in-maheshpur-varanasi-iid-1863463793,OnePlus 7T,oneplus,87,launch,8,spec,128,good,no,yes,7900,'Good condition on bill no box' (7T ships only with 8 GB)
+13,https://www.olx.in/item/mobile-phones-c1453-used-realme-in-laxman-pura-varanasi-iid-1863330434,Realme 6i,realme,77,launch,6,seller,64,like_new,no,no,5500,"'mint condition', 'Only mobile', '6/64'"
+14,https://www.olx.in/item/mobile-phones-c1453-used-oppo-in-bhelupur-varanasi-iid-1863230100,Oppo A17k,oppo,50,launch,3,seller,64,fair,no,no,5500,"display changed, small crack, only mobile"
+15,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-andhrapul-varanasi-iid-1863166241,Vivo Y22,vivo,51,launch,4,seller,64,like_new,no,no,6000,'best new condition'
+16,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-chandpur-varanasi-iid-1862936590,Realme C33,realme,51,launch,4,seller,64,good,no,no,5999,'good conditions phone khula nahi'
+17,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-kotwali-varanasi-iid-1849711468,iPhone 14 Pro Max,apple,51,launch,6,spec,256,good,yes,no,49999,"'Good condition', 'with cable box'"
+18,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-khojwa-varanasi-iid-1863172636,Vivo Y93,vivo,96,launch,3,seller,64,fair,no,no,2800,'very good condition' but fingerprint broken
+19,https://www.olx.in/item/mobile-phones-c1453-used-samsung-in-chandmeri-varanasi-iid-1863032567,Galaxy A12,samsung,70,launch,4,seller,64,fair,no,no,3800,display replaced
+20,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-sigra-varanasi-iid-1862612168,Vivo S1 Pro,vivo,83,launch,8,seller,128,fair,no,no,4444,"'Display change', dust in front camera, only mobile"
+21,https://www.olx.in/item/mobile-phones-c1453-used-mi-in-jaitpura-varanasi-iid-1862228361,Redmi 9 Prime,xiaomi,76,launch,4,seller,64,good,no,no,4100,'4.64 Acchi kandishn me koi problem nahi'
+22,https://www.olx.in/item/mobile-phones-c1453-used-infinix-in-maduhadin-varanasi-iid-1862225898,Infinix Smart 5,infinix,70,launch,2,seller,32,fair,no,no,2800,small black mark on display edge
+23,https://www.olx.in/item/mobile-phones-c1453-used-samsung-in-kanhai-ki-sarai-varanasi-iid-1863438573,Galaxy J8,samsung,101,launch,4,seller,64,fair,yes,no,3500,"touch slightly damaged, 'box available'"
+24,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-lachhmanpur-varanasi-iid-1862311028,Vivo Y20,vivo,76,launch,4,seller,64,good,no,no,4800,"'koi problem nhi', 'Bill box charger nhi'"
+25,https://www.olx.in/item/mobile-phones-c1453-used-samsung-in-maduhadin-varanasi-iid-1862879037,Galaxy M10s,samsung,87,launch,4,seller,64,good,no,no,3800,'best quality hai'
+26,https://www.olx.in/item/mobile-phones-c1453-used-samsung-in-jaitpura-varanasi-iid-1862761620,Galaxy A6+,samsung,103,launch,4,seller,64,fair,no,no,3500,'good condition but display change'
+27,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-lohta-varanasi-iid-1863019355,Vivo Y21,vivo,64,launch,4,seller,64,fair,no,no,4500,'display change hai'
+28,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-sigra-varanasi-iid-1863237945,Vivo Y12s,vivo,71,launch,3,seller,32,fair,no,no,4000,'display change'
+29,https://www.olx.in/item/mobile-phones-c1453-used-realme-in-shivpur-varanasi-iid-1862270347,Realme C35,realme,57,launch,4,seller,64,good,no,no,4800,'No any problem in phone'
+30,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-peelikothi-varanasi-iid-1862388992,iPhone 7,apple,123,launch,2,spec,32,fair,yes,no,4800,"'Screen Futi Hai', 'With Box And Cable'"
+31,https://www.olx.in/item/mobile-phones-c1453-used-vivo-in-chauk-varanasi-iid-1862578490,Vivo Y20A,vivo,71,launch,3,seller,64,like_new,no,no,6000,"'condition ekdm new ek bhi scratch nhi', 'Only phone'"
+32,https://www.olx.in/item/mobile-phones-c1453-used-infinix-in-bhelupur-varanasi-iid-1862558682,Infinix Hot 9,infinix,78,launch,4,seller,64,fair,no,no,5500,"speaker broken, 'Bill box nahi'"
+33,https://www.olx.in/item/mobile-phones-c1453-used-iphone-in-reveri-talab-varanasi-iid-1862519078,iPhone 7,apple,123,launch,2,spec,128,fair,no,no,5500,"display changed, wifi/bluetooth problem"
+34,https://www.olx.in/item/mobile-phones-c1453-used-oppo-in-nai-basti-varanasi-iid-1863152744,Oppo F21 Pro,oppo,56,launch,8,seller,128,fair,no,no,5000,"'display change hai', '8GB ram 128 Gb'"
